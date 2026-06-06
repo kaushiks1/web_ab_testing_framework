@@ -1,0 +1,3 @@
+variant,users,conversions,conversion_rate,total_revenue_gbp,revenue_per_visitor,add_to_cart_rate,checkout_start_rate,bounce_rate,avg_session_duration_sec,avg_pageviews
+control,20943,1227,0.0586,93880.43,4.4827,0.2273,0.1467,0.341,112.2952,3.4729
+variant,21057,1552,0.0737,121558.58,5.7728,0.3343,0.2404,0.2949,113.0822,3.4953

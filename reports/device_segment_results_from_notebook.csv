@@ -1,0 +1,7 @@
+device_type,variant,users,conversion_rate,revenue_per_visitor,add_to_cart_rate,bounce_rate
+Desktop,control,6290,0.0676,5.5379,0.2801,0.3436
+Desktop,variant,6220,0.0805,6.811,0.3656,0.2902
+Mobile,control,12991,0.0533,3.9037,0.2012,0.3394
+Mobile,variant,13091,0.0713,5.3724,0.3159,0.2972
+Tablet,control,1662,0.0656,5.0142,0.231,0.3436
+Tablet,variant,1746,0.067,5.0764,0.3603,0.2938

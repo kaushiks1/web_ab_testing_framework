@@ -1,0 +1,24 @@
+file,column,description
+ab_test_web_analytics.csv,user_id,Unique anonymous website user identifier
+ab_test_web_analytics.csv,experiment_id,Experiment identifier
+ab_test_web_analytics.csv,variant,A/B test assignment: control or variant
+ab_test_web_analytics.csv,visit_date,Date of website visit
+ab_test_web_analytics.csv,country,User country
+ab_test_web_analytics.csv,device_type,Device used by the visitor
+ab_test_web_analytics.csv,traffic_source,Marketing/source channel
+ab_test_web_analytics.csv,sessions,Number of sessions during test window
+ab_test_web_analytics.csv,pageviews,Number of pageviews
+ab_test_web_analytics.csv,product_views,Number of product detail page views
+ab_test_web_analytics.csv,add_to_cart,1 if user added item to cart
+ab_test_web_analytics.csv,checkout_start,1 if user started checkout
+ab_test_web_analytics.csv,converted,Primary success metric: 1 if user purchased
+ab_test_web_analytics.csv,revenue_gbp,Purchase revenue in GBP
+ab_test_web_analytics.csv,avg_session_duration_sec,Average session duration in seconds
+ab_test_web_analytics.csv,bounced,1 if visitor bounced
+web_funnel_events_sample.csv,event_id,Unique event identifier
+web_funnel_events_sample.csv,user_id,Unique anonymous website user identifier
+web_funnel_events_sample.csv,event_time,Timestamp of web analytics event
+web_funnel_events_sample.csv,event_name,Website event name
+web_funnel_events_sample.csv,variant,A/B test assignment: control or variant
+web_funnel_events_sample.csv,device_type,Device used by the visitor
+web_funnel_events_sample.csv,traffic_source,Marketing/source channel

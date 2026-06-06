@@ -1,0 +1,17 @@
+traffic_source,variant,users,conversion_rate,revenue_per_visitor,add_to_cart_rate,bounce_rate
+Affiliate,control,855,0.0444,3.168,0.1942,0.3357
+Affiliate,variant,799,0.0676,6.3491,0.3154,0.2829
+Direct,control,2925,0.0779,5.6138,0.2848,0.3371
+Direct,variant,2954,0.0907,6.8856,0.39,0.2898
+Display,control,1010,0.0455,2.8231,0.1683,0.3495
+Display,variant,1048,0.0573,4.3832,0.271,0.2662
+Email,control,2195,0.0765,6.1094,0.2629,0.338
+Email,variant,2016,0.0873,7.313,0.3869,0.3016
+Organic Search,control,5438,0.0533,4.1226,0.2218,0.3415
+Organic Search,variant,5537,0.0694,5.3268,0.326,0.2908
+Paid Search,control,4136,0.0655,5.2409,0.2556,0.3404
+Paid Search,variant,4192,0.0787,6.1997,0.3628,0.2944
+Paid Social,control,3122,0.0368,2.8489,0.1621,0.3485
+Paid Social,variant,3231,0.0597,4.5679,0.268,0.3126
+Referral,control,1262,0.0563,4.3585,0.1941,0.3328
+Referral,variant,1280,0.068,5.1297,0.2961,0.3016

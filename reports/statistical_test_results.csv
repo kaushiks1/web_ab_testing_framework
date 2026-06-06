@@ -1,0 +1,2 @@
+control_users,variant_users,control_conversions,variant_conversions,control_conversion_rate,variant_conversion_rate,absolute_lift,relative_lift,z_statistic,p_value,statistically_significant_at_95,control_ci_low,control_ci_high,variant_ci_low,variant_ci_high,control_revenue_per_visitor,variant_revenue_per_visitor,revenue_ttest_p_value
+20943,21057,1227,1552,0.0586,0.0737,0.0151,0.2577,-6.2317,0.0,True,0.0555,0.0618,0.0703,0.0773,4.48,5.77,0.0
